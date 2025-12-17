@@ -1,0 +1,67 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css');
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    font-size: 16px;
+}
+
+div.header {
+    padding-left: 20%;
+    padding-right: 20%;
+    margin: 0 auto;
+    image-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    text-align: center;
+    padding-top: 10%;
+    color: #black;
+    font-family: "Cheltenham";
+}
+
+h2 {
+    font-size: 20px;
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    color: #2b2b29;
+    font-family: "Franklin Gothic";
+}
+
+.caption {
+    font-size: 14px;
+    font-style: italic;
+    font-family: "Georgia";
+    color: #2b2b29;
+    margin: 0 auto;
+}
+
+.body {
+    width: 50%;
+    margin: 0 auto;
+    padding-top: 2%;
+    font-size: 16px;
+    color: #2b2b29;
+    font-family: "Georgia";
+}
+
+
+/*********************************************************************
+  YOUR TABLET/DESKTOP STYLES GO HERE
+*********************************************************************/
+@media(min-width: 681px) {
+    /* Any adjustments for tablets and larger go here.
+    Note these styles will be applied to anything 681px or larger -- so tablet AND desktop */
+}
+
+/*********************************************************************
+  YOUR DESKTOP-ONLY STYLES GO HERE
+*********************************************************************/
+@media(min-width: 729px) {
+    /* Any adjustments for desktop and larger go here.
+    Note these styles will be applied to anything 729px or larger -- so desktop */
+}
